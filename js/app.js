@@ -70,3 +70,5 @@ function embaralha(lista) {
             [lista[indiceAleatorio], lista[indice - 1]];
     }
 }
+
+//alteração teste feita em 04/05/2026
